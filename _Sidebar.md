@@ -3,6 +3,7 @@
 * [Hello World](https://github.com/esrol/esrol-server-app/wiki/Hello-World)
 * Guide
  * [Installation](https://github.com/esrol/esrol-server-app/wiki/Installation)
+ * [Compatibility](https://github.com/esrol/esrol-server-app/wiki/Compatibility)
  * [Commands](https://github.com/esrol/esrol-server-app/wiki/Commands)
  * [Initializers](https://github.com/esrol/esrol-server-app/wiki/Initializers)
  * [Middlewares](https://github.com/esrol/esrol-server-app/wiki/Middlewares)

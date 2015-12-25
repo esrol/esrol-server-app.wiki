@@ -3,4 +3,4 @@ $ npm init
 $ npm install esrol
 ```
 
-`Don't use --save`
+_Don't use any `--save`_

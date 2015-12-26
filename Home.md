@@ -19,7 +19,6 @@ _This is my personal opinion. You don't have to stick with it or feel offended_.
  * [Sockets](https://github.com/esrol/esrol-server-app/wiki/Sockets)
  * [Cluster](https://github.com/esrol/esrol-server-app/wiki/Cluster)
 * [How it Works](https://github.com/esrol/esrol-server-app/wiki/How-it-Works)
-* [Examples](https://github.com/esrol/esrol-server-app/wiki/Examples)
 * [Benchmarks :ok_hand:](https://github.com/esrol/esrol-server-app/wiki/Benchmarks)
 * [Contribution](https://github.com/esrol/esrol-server-app/wiki/Contribution)
 * [Tests](https://github.com/esrol/esrol-server-app/wiki/Tests)

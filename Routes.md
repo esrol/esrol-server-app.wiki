@@ -14,12 +14,35 @@ Each route can have multiple methods to handle different request types (GET, PUT
 Esrol is using <a href="https://en.wikipedia.org/wiki/Representational_state_transfer" target="_blank">RESTful</a> architecture for implementing web service APIs. The implementation for routing is trough <a href="https://github.com/esrol/esrol-router/blob/master/lib/router/router.js#L74" target="_blank">simple string manipulation</a>.
 
 Examples for matching end points:  
-`/posts` will match `/posts`   - {type}MulitpleRecords  
-`/posts/` will match `/posts`  - {type}MulitpleRecords  
-`/posts//` will be 404  
-`/posts/1` will match `/posts` - {type}SingleRecord  
-`/posts/1/` will match `/posts` - {type}SingleRecord  
-`/posts/1/` will be 404  
+_app/routes/http-routes/posts.js_
+```js
+'use strict';
+
+module.exports = class Posts {
+
+  static get url() {
+    return '/posts';
+  }
+
+  static getMultipleRecords(req, res) {
+
+  }
+
+  static getSingleRecord(req, res) {
+
+  }
+
+};
+
+```
+`www.example.com/posts` will match `/posts` as `url` property and {type}MulitpleRecords as method  
+`www.example.com/posts/` will match `/posts` as `url` property and {type}MulitpleRecords as method  
+`www.example.com/posts//` will be 404  
+`www.example.com/posts/1` will match `/posts` as `url` property and {type}SingleRecord as method  
+`www.example.com/posts/1/` will match `/posts` as `url` property and {type}SingleRecord as method   
+`www.example.com/posts/1//` will be 404 
+`www.example.com/posts/1/foo` will be 404   
+`www.example.com/posts/foo/bar` will be 404  
 
 _type_ is the request method type (eg: GET, POST, DELETE etc)
 

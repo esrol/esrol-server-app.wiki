@@ -13,6 +13,7 @@
 * [How it Works](https://github.com/esrol/esrol-server-app/wiki/How-it-Works)
 * [Benchmarks :ok_hand:](https://github.com/esrol/esrol-server-app/wiki/Benchmarks)
 * [Contribution](https://github.com/esrol/esrol-server-app/wiki/Contribution)
+* [Release Schedule](https://github.com/esrol/esrol-server-app/wiki/Release-Schedule)
 * [Tests](https://github.com/esrol/esrol-server-app/wiki/Tests)
 * [License](https://github.com/esrol/esrol-server-app/wiki/License)
 * [FAQ](https://github.com/esrol/esrol-server-app/wiki/FAQ)

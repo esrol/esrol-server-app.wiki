@@ -8,5 +8,5 @@ $ npm run app
 $ curl localhost:3333/ping
 ```
 
-Or open in the browser `http://localhost:3333/ping`
+Or open in the browser `http://localhost:3333/ping`  
 Should receive `pong`

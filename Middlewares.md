@@ -1,0 +1,48 @@
+The Middlewares provides a functionality to access the request, the response, and to call the next middleware function in the application’s request-response cycle. They behave similar to Express.js middlewares. If a request can be handled by certain route, the router pass the request and the response to the middlewares.
+
+The Middlewares are called successively, the order is determined by the priority property - lower, the better. Each middleware must exports `onRequest` method and `priority` property with int value.
+
+Currently, only HTTP middlewares are functional.
+
+How to use it:  
+
+_app/middlewares/http-middlewares/some-middleware.js_
+
+```js
+'use strict';
+
+module.exports = class SomeMiddleware {
+
+  static get priority() {
+    return 1;
+  }
+
+  static onRequest(req, res, next) {
+    // some code
+    next();
+  }
+
+};
+
+```
+
+You can use third party modules as middleware as well. Example of commonly used middleware in Express.js:
+
+_app/middlewares/http-middlewares/body-parser.js_
+```js
+'use strict';
+let parser = require('body-parser').urlencoded({extended: true});
+
+module.exports = class BodyParser {
+
+  static get priority() {
+    return 1;
+  }
+
+  static onRequest(req, res, next) {
+    return parser(req, res, next);
+  }
+
+};
+
+```

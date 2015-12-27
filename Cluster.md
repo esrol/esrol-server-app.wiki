@@ -1,0 +1,30 @@
+<a href="https://nodejs.org/api/cluster.html" target="_blank">Node Cluster API</a> is implemented as component, so everything that you need to do is to enabled it from `config.json` file. 
+
+_app/config/config.json_
+```json
+"cluster": {
+  "enabled": true,
+  "cores": "auto"
+}
+```
+_If `cores` property has an `auto` value, `require('os').cpus().length` will be used. If you want, you can specify the number by putting an int value - 4 - for four cores. If you need more information about `cluster`, please refer to <a href="https://nodejs.org/api/cluster.html" target="_blank">Node Cluster API</a>_
+
+## Note
+If you have enabled HTTP server and want to run in cluster or you have enabled HTTP server, and HTTP WEBSOCKETS make sure that you have enabled cluster it in both places:  
+_app/config/config.json_
+```json
+"cluster": {
+  "enabled": true,
+  "cores": "auto"
+},
+"servers": {
+  "http": {
+    "enabled": true,
+    "port": 3333,
+    "methods": ["get", "put", "post", "delete"],
+    "webSockets": true,
+    "cluster": true
+  }
+}
+```
+

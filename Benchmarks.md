@@ -1,4 +1,4 @@
-Everyone knows benchmarks are a specific measurement and don’t account for all cases, and often, they are irrelevant in real world. In most cases, if the speed of Node is not good enough, this is not because of Node itself, but because of you. However, it's good to see where are we compared to other frameworks in terms of performance.
+Everyone knows benchmarks are a specific measurement and don’t account for all cases, and often, they are irrelevant in the real world. In most cases, if the speed of Node is not good enough, this is not because of Node itself, but because of you. However, it's good to see where are we compared to other frameworks in terms of performance.
 
 * <a href="#notes">Notes</a>
 * <a href="#native-implementation">Native implementation</a>

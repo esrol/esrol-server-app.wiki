@@ -128,7 +128,7 @@ module.exports = class Users {
 
 ## 404
 
-If there is no route to handle the request, the server will responds with status 404. However, if you want to handle all 404 requests, all you need to do is to create four-oh-four route:
+If there is no route to handle the request, the server will respond with status 404. However, if you want to handle all 404 requests, all you need to do is to create four-oh-four route:
 
 _app/routes/http-routes/four-oh-four.js_
 ```js

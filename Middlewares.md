@@ -1,6 +1,6 @@
-The Middlewares provides a functionality to access the request, the response, and to call the next middleware function in the application’s request-response cycle. They behave similar to Express.js middlewares. If a request can be handled by certain route, the router pass the request and the response to the middlewares.
+The Middlewares provides a functionality to access the request, the response, and to call the next middleware function in the application’s request-response cycle. They behave similar to Express.js middlewares. If a request can be handled by certain route, the router passes the request and the response to the middlewares.
 
-The Middlewares are called successively, the order is determined by the priority property - lower, the better. Each middleware must exports `onRequest` method and `priority` property with int value.
+The Middlewares are called successively, the order is determined by the priority property - the lower, the better. Each middleware must export `onRequest` method and `priority` property with int value.
 
 Currently, only HTTP middlewares are functional.
 

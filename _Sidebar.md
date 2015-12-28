@@ -5,6 +5,7 @@
  * [Installation :runner:](https://github.com/esrol/esrol-server-app/wiki/Installation)
  * [Compatibility :warning:](https://github.com/esrol/esrol-server-app/wiki/Compatibility)
  * [Commands :zap:](https://github.com/esrol/esrol-server-app/wiki/Commands)
+ * [Startup Callback :telephone_receiver:](https://github.com/esrol/esrol-server-app/wiki/Startup-Callback)
  * [Initializers :electric_plug:](https://github.com/esrol/esrol-server-app/wiki/Initializers)
  * [Middlewares :bullettrain_side:](https://github.com/esrol/esrol-server-app/wiki/Middlewares)
  * [Routes :vertical_traffic_light:](https://github.com/esrol/esrol-server-app/wiki/Routes)

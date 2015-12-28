@@ -5,12 +5,35 @@ _app/config/config.json_
 "cluster": {
   "enabled": true,
   "cores": "auto"
+},
+"servers": {
+  "http": {
+    "enabled": false,
+    "port": 3333,
+    "methods": ["get", "put", "post", "delete"],
+    "webSockets": false,
+    "cluster": false
+  },
+  "https": {
+    "enabled": false
+  },
+  "tcp": {
+    "enabled": true,
+    "port": 3334,
+    "allowHalfOpen": false,
+    "pauseOnConnect": false
+  },
+  "udp": {
+    "type": "udp4",
+    "enabled": false,
+    "port": 3335
+  }
 }
 ```
 _If `cores` property has an `auto` value, `require('os').cpus().length` will be used. If you want, you can specify the number by putting an int value - 4 - for four cores. If you need more information about `cluster`, please refer to <a href="https://nodejs.org/api/cluster.html" target="_blank">Node Cluster API</a>_
 
 ## Note
-If you have enabled HTTP server and want to run in cluster or you have enabled HTTP server, and HTTP WEBSOCKETS make sure that you have enabled cluster it in both places:  
+If you have enabled HTTP server and want to run in cluster, make sure that you have enabled cluster it in both places:  
 _app/config/config.json_
 ```json
 "cluster": {
@@ -22,8 +45,22 @@ _app/config/config.json_
     "enabled": true,
     "port": 3333,
     "methods": ["get", "put", "post", "delete"],
-    "webSockets": true,
+    "webSockets": false,
     "cluster": true
+  },
+  "https": {
+    "enabled": false
+  },
+  "tcp": {
+    "enabled": false,
+    "port": 3334,
+    "allowHalfOpen": false,
+    "pauseOnConnect": false
+  },
+  "udp": {
+    "type": "udp4",
+    "enabled": false,
+    "port": 3335
   }
 }
 ```

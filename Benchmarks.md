@@ -1,5 +1,13 @@
 Everyone knows benchmarks are a specific measurement and don’t account for all cases, and often, they are irrelevant in real world. In most cases, if the speed of Node is not good enough, this is not because of Node itself, but because of you. However, it's good to see where are we compared to other frameworks in terms of performance.
 
+* <a href="#notes">Notes</a>
+* <a href="#native-implementation">Native implementation</a>
+* <a href="#esrol">Esrol</a>
+* <a href="#express.js">Express.js</a>
+* <a href="#loopback">Loopback</a>
+
+***
+
 # Notes
  * OS - Ubuntu 14.04
  * CPU - Intel(R) Xeon(R) CPU E3-1231 v3 @ 3.40GHz / 8 cores
@@ -10,6 +18,97 @@ Everyone knows benchmarks are a specific measurement and don’t account for all
 
 ***
 
+## Native implementation
+
+##### Code
+_In index.js_
+```js
+require('http').createServer((req, res) => {
+  res.end('pong');
+}).listen(3333);
+```
+
+```sh
+$ node .
+$ ab -n 2000000 -c 500 http://localhost:3333
+```
+##### Results
+
+```
+This is ApacheBench, Version 2.3 <$Revision: 1528965 $>
+Copyright 1996 Adam Twiss, Zeus Technology Ltd, http://www.zeustech.net/
+Licensed to The Apache Software Foundation, http://www.apache.org/
+
+Benchmarking localhost (be patient)
+Completed 200000 requests
+Completed 400000 requests
+Completed 600000 requests
+Completed 800000 requests
+Completed 1000000 requests
+Completed 1200000 requests
+Completed 1400000 requests
+Completed 1600000 requests
+Completed 1800000 requests
+Completed 2000000 requests
+Finished 2000000 requests
+
+
+Server Software:        
+Server Hostname:        localhost
+Server Port:            3333
+
+Document Path:          /
+Document Length:        4 bytes
+
+Concurrency Level:      500
+Time taken for tests:   103.317 seconds
+Complete requests:      2000000
+Failed requests:        0
+Total transferred:      158000000 bytes
+HTML transferred:       8000000 bytes
+Requests per second:    19357.82 [#/sec] (mean)
+Time per request:       25.829 [ms] (mean)
+Time per request:       0.052 [ms] (mean, across all concurrent requests)
+Transfer rate:          1493.43 [Kbytes/sec] received
+
+Connection Times (ms)
+              min  mean[+/-sd] median   max
+Connect:        0   12 130.7      0   31064
+Processing:     5   13   9.7     12    1812
+Waiting:        5   13   9.7     12    1812
+Total:          5   26 132.5     12   31081
+
+Percentage of the requests served within a certain time (ms)
+  50%     12
+  66%     12
+  75%     15
+  80%     16
+  90%     17
+  95%     18
+  98%     20
+  99%   1009
+ 100%  31081 (longest request)
+```
+
+##### Memory
+
+```sh
+$ preg node
+```
+
+```
+3500
+```
+
+```sh
+$ ps -p 3500 -O rss | gawk '{ sum += $2 }; END {print "Total memory usage =", sum/1024, "MB" ;};'
+```
+
+```
+Total memory usage = 69.0938 MB
+```
+
+***
 
 ### Esrol
 

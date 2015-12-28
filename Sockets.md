@@ -1,4 +1,4 @@
-The sockets component allows to handle sockets from different type of servers. Each handle must export `onRequest` method.
+The sockets component allows you to handle sockets from different types of servers. Each handle must export `onRequest` method.
 
 * <a href="#tcp">TCP</a>  
 * <a href="#udp">UDP</a>  

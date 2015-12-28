@@ -1,6 +1,6 @@
-Initializers provide an opportunity to configure and set up dependency injections in your application on startup. They're included before middlewares, routes and sockets.
+Initializers provide an opportunity to configure and set up dependency injections in your application on startup. They're included before middlewares, routes, and sockets.
 
-Initializers are instatinated successively in asynchronous manner and the order is determined by the `priority` property - lower, the better. Each initializer must be es6 `class` or `constructor` and should have static `priority` property with `int` value. 
+Initializers are instatinated successively in an asynchronous manner and the order is determined by the `priority` property - the lower, the better. Each initializer must be es6 `class` or `constructor` and should have static `priority` property with `int` value. 
 
 _app/initializers/mysql.js_
 ```js

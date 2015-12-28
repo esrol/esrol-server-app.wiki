@@ -1,4 +1,4 @@
-<a href="https://nodejs.org/api/cluster.html" target="_blank">Node Cluster API</a> is implemented as component, so everything that you need to do is to enabled it from `config.json` file. 
+<a href="https://nodejs.org/api/cluster.html" target="_blank">Node Cluster API</a> is implemented as a component, so everything that you need to do is to enable it from `config.json` file. 
 
 _app/config/config.json_
 ```json

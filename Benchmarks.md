@@ -3,7 +3,7 @@ Everyone knows benchmarks are a specific measurement and don’t account for all
 * <a href="#notes">Notes</a>
 * <a href="#native-implementation">Native implementation</a>
 * <a href="#esrol">Esrol</a>
-* <a href="#express.js">Express.js</a>
+* <a href="#express">Express</a>
 * <a href="#loopback">Loopback</a>
 
 ***
@@ -199,7 +199,7 @@ Total memory usage = 82.8633 MB
 ***
 
 
-### Express.js
+### Express
 
 ##### Code
 

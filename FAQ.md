@@ -1,10 +1,10 @@
-####  Q: Currently, JS Modules on GitHub >= JS developers and now we have another one, why? 
-_A: Because won't hurt anyone._
+####  Q: Currently, JS Modules on GitHub outnumber JS developers and now we have another one, why? 
+_A: Because it won't hurt anyone._
 
 #### Q: Why GitHub Wiki?
-_A: Because it's easier, faster and it's not something new - most of the developers are familiar with it. If the project scale and grow, it will be moved to its own store with a mirror here._
+_A: Because it's easier, faster, and it's not something new - most of the developers are familiar with it. If the project scales and grows, it will be moved to its own store with a mirror here._
 
-#### Q: Why ES6 Classes instead prototypes or constructors?
+#### Q: Why ES6 Classes instead of prototypes or constructors?
 _A: Because they're doing a perfect job. They're syntax sugar, which makes the code better structured with less typing and you won't be able to declare ambiguous variable between methods. Furthermore, in most of the cases I'm using static methods._
 
 #### Q: Is it production ready?

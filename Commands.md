@@ -30,4 +30,4 @@ _Tests using <a href="https://mochajs.org/" _target="">Mocha</a>, but you can ch
 $ npm run coverage
 ```
 
-_I'm using <a href="https://github.com/gotwarlost/istanbul" target="_blank">Istanbul</a> and for your conviniance you have <a href="https://travis-ci.org/" target="_blank">Travis config</a> and <a href="https://coveralls.io/" target="_blank">Coveralss script</a>, so you can receive live notifications for build and coverage on every commit. You can change this from `package.json` as well._
+_I'm using <a href="https://github.com/gotwarlost/istanbul" target="_blank">Istanbul</a> and for your convenience you have <a href="https://travis-ci.org/" target="_blank">Travis config</a> and <a href="https://coveralls.io/" target="_blank">Coveralss script</a>, so you can receive live notifications for build and coverage on every commit. You can change this from `package.json` as well._

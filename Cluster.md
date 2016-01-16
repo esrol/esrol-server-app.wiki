@@ -1,3 +1,5 @@
+Defined in <a href="https://github.com/esrol/esrol-servers/blob/master/lib/cluster/cluster.js" target="_blank">Esrol-servers</a> and implemented in <a href="https://github.com/esrol/esrol-server-app/blob/master/lib/components/servers/servers.js#L97" target="_blank">Esrol-server-app</a>
+
 <a href="https://nodejs.org/api/cluster.html" target="_blank">Node Cluster API</a> is implemented as a component, so everything that you need to do is to enable it from `config.json` file. 
 
 _app/config/config.json_

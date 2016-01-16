@@ -1,4 +1,4 @@
-The request object represents the HTTP request and it's using the Express.js request for a reference. Defined in <a href="" target="_blank">Esrol-router - request.js</a>. Currently, only few methods are implemented.
+The request object represents the HTTP request and it's using the Express.js request for a reference. Defined in <a href="https://github.com/esrol/esrol-router/blob/master/lib/router/request.js" target="_blank">Esrol-router - request.js</a>. Currently, only few methods are implemented.
 
 * <a href="#path">path</a>
 * <a href="#xhr">xhr</a>

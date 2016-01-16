@@ -1,4 +1,4 @@
-Defined in <a href="https://github.com/esrol/esrol-servers/tree/master/lib">Esrol-servers</a> and implemented in <a href="https://github.com/esrol/esrol-server-app/blob/master/lib/components/servers/servers.js" target="_blank">Esrol-server-app</a>
+Defined in <a href="https://github.com/esrol/esrol-servers/tree/master/lib" target="_blank">Esrol-servers</a> and implemented in <a href="https://github.com/esrol/esrol-server-app/blob/master/lib/components/servers/servers.js" target="_blank">Esrol-server-app</a>
 
 At the moment, Esrol allows you to create 4 different server types in your application: HTTP, TCP, UDP and HTTP WEBSOCKET. The process of enabling a server is pretty easy:
 

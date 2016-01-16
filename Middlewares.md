@@ -1,4 +1,4 @@
-Defined in <a href="https://github.com/esrol/esrol-middlewares/blob/master/lib/middleware.js">Esrol-middlewares</a> and implemented in <a href="https://github.com/esrol/esrol-server-app/blob/master/lib/components/servers/servers.js#L170">Esrol-server-app</a>
+Defined in <a href="https://github.com/esrol/esrol-middlewares/blob/master/lib/middleware.js" target="_blank">Esrol-middlewares</a> and implemented in <a href="https://github.com/esrol/esrol-server-app/blob/master/lib/components/servers/servers.js#L170" target="_blank">Esrol-server-app</a>
 
 The Middlewares provides a functionality to access the request, the response, and to call the next middleware function in the application’s request-response cycle. They behave similar to Express.js middlewares. If a request can be handled by certain route, the router passes the request and the response to the middlewares.
 

@@ -7,19 +7,23 @@ The main goal is to provide a stable back-end solution, by not violating <a href
 _This is my personal opinion. You don't have to stick with it or feel offended_.
 
 ## Getting Started
+* [Home :star:](https://github.com/esrol/esrol-server-app/wiki/Home)
 * [Why :boom:](https://github.com/esrol/esrol-server-app/wiki/Why)
 * [Hello World :cupid:](https://github.com/esrol/esrol-server-app/wiki/Hello-World)
 * Guide
  * [Installation :runner:](https://github.com/esrol/esrol-server-app/wiki/Installation)
  * [Compatibility :warning:](https://github.com/esrol/esrol-server-app/wiki/Compatibility)
  * [Commands :zap:](https://github.com/esrol/esrol-server-app/wiki/Commands)
+ * [Naming Conventions :name_badge:](https://github.com/esrol/esrol-server-app/wiki/Naming-Conventions)
  * [Startup Callback :telephone_receiver:](https://github.com/esrol/esrol-server-app/wiki/Startup-Callback)
  * [Initializers :electric_plug:](https://github.com/esrol/esrol-server-app/wiki/Initializers)
  * [Middlewares :bullettrain_side:](https://github.com/esrol/esrol-server-app/wiki/Middlewares)
  * [Routes :vertical_traffic_light:](https://github.com/esrol/esrol-server-app/wiki/Routes)
  * [Sockets :alien:](https://github.com/esrol/esrol-server-app/wiki/Sockets)
  * [Servers :sunglasses:](https://github.com/esrol/esrol-server-app/wiki/Servers)
- * [Cluster :joy:](https://github.com/esrol/esrol-server-app/wiki/Cluster)
+ * [HTTP Request :waxing_crescent_moon:](https://github.com/esrol/esrol-server-app/wiki/Request) 
+ * [HTTP Response :waning_crescent_moon:](https://github.com/esrol/esrol-server-app/wiki/Response) 
+ * [Cluster :joy:](https://github.com/esrol/esrol-server-app/wiki/Cluster) 
 * [How it Works :musical_note:](https://github.com/esrol/esrol-server-app/wiki/How-it-Works)
 * [Benchmarks :ok_hand:](https://github.com/esrol/esrol-server-app/wiki/Benchmarks)
 * [Contribution :clap:](https://github.com/esrol/esrol-server-app/wiki/Contribution)

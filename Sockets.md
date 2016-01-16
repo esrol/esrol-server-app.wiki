@@ -1,3 +1,5 @@
+Defined in <a href="https://github.com/esrol/esrol-servers/tree/master/lib" target="_blank">Esrol-servers</a> and implemented in <a href="https://github.com/esrol/esrol-server-app/blob/master/lib/components/servers/servers.js" target="_blank">Esrol-server-app</a>
+
 The sockets component allows you to handle sockets from different types of servers. Each handle must export `onRequest` method.
 
 * <a href="#tcp">TCP</a>  

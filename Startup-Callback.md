@@ -4,7 +4,7 @@ Esrol will call the callback _(if passed)_, when all components are included, in
 let App = require('esrol-server-app');
 let path = require('path');
 new App(path.join(__dirname, 'app'), () => {
-  console.log ('Startup is finished.');
+  console.log ('Server(s) are listening and startup is finished.');
 });
 
 ```

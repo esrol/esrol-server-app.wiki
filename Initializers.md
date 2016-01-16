@@ -1,3 +1,6 @@
+Defined in <a href="https://github.com/esrol/esrol-initializer/blob/master/lib/initializer.js" target="_blank">Esrol-initializer</a> and implemented in <a href="https://github.com/esrol/esrol-server-app/blob/master/lib/components/initializers/initializers.js" target="_blank">Esrol-server-app</a>
+
+
 Initializers provide an opportunity to configure and set up dependency injections in your application on startup. They're included before middlewares, routes, and sockets.
 
 Initializers are instatinated successively in an asynchronous manner and the order is determined by the `priority` property - the lower, the better. Each initializer must be es6 `class` or `constructor` and should have static `priority` property with `int` value. 

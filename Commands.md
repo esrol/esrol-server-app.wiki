@@ -1,3 +1,6 @@
+Defined in <a href="https://github.com/esrol/esrol/blob/master/apps/server/esrol-package.json#L24" target="_blank">Esrol</a>
+
+
 ## Run application in dev mode
 ```sh
 $ npm run app

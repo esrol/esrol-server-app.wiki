@@ -6,10 +6,10 @@ _<a href="https://github.com/esrol/esrol" target="_blank">Esrol</a> will follow 
 ## Table
 | Date | Version | Features | Issues | Responsible |
 | ---- | ---- | ---- | ---- | ---- | ---- |
-| 2016-02-15 | 0.23.0 | Middlewares - sockets middlewares || Ivaylo Ivanov|
-| 2016-02-05 | 0.22.0 | Routes - before route hook || Ivaylo Ivanov|
-| 2016-01-05 / 2016-01-25 | 0.21.0 | Routes - namespaces || Ivaylo Ivanov|
-| 2016-01-05 / 2016-01-15 | 0.2.0 ||| Ivaylo Ivanov |  |
+| 2016-03-15 | 0.23.0 | Middlewares - sockets middlewares || Ivaylo Ivanov|
+| 2016-02-30 | 0.22.0 | Routes - before route hook || Ivaylo Ivanov|
+| 2016-02-05 / 2016-02-15 | 0.21.0 | Routes - namespaces || Ivaylo Ivanov|
+| 2016-01-25 / 2016-02-05 | 0.2.0 ||| Ivaylo Ivanov |  |
 
 
 ## Notes

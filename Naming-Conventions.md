@@ -12,7 +12,7 @@ Esrol is using dashes for files, like:
 `middlewares\authenticate.js`  
 
 ## Javascript
-Esrol is using camelCase convention:
+Esrol is using camelCase for variables and PascalCase for classes:
 
 ```js
 let foo = {};

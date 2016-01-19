@@ -20,7 +20,7 @@ _app/config/config.json_
     "http": {
       "enabled": true,
       "port": 3333,
-      "methods": ["get", "put", "post", "delete"],
+      "methods": ["get", "put", "post", "delete", "options"],
       "webSockets": false,
       "cluster": false
     },
@@ -50,7 +50,7 @@ _app/config/config.json_
     "http": {
       "enabled": false,
       "port": 3333,
-      "methods": ["get", "put", "post", "delete"],
+      "methods": ["get", "put", "post", "delete", "options"],
       "webSockets": false,
       "cluster": false
     },
@@ -81,7 +81,7 @@ _app/config/config.json_
     "http": {
       "enabled": false,
       "port": 3333,
-      "methods": ["get", "put", "post", "delete"],
+      "methods": ["get", "put", "post", "delete", "options"],
       "webSockets": false,
       "cluster": false
     },
@@ -112,7 +112,7 @@ _app/config/config.json_
     "http": {
       "enabled": true,
       "port": 3333,
-      "methods": ["get", "put", "post", "delete"],
+      "methods": ["get", "put", "post", "delete", "options"],
       "webSockets": true,
       "cluster": false
     },
@@ -146,7 +146,7 @@ _app/config/config.json_
     "http": {
       "enabled": true,
       "port": 3333,
-      "methods": ["get", "put", "post", "delete"],
+      "methods": ["get", "put", "post", "delete", "options"],
       "webSockets": true,
       "cluster": false
     },

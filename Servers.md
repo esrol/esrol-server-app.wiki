@@ -37,6 +37,36 @@ _app/config/config.json_
   }
 }
 ```
+
+You can also set a namespace of your server by setting a namespace property with value as follow:
+```js
+{
+  "cluster": {
+    "enabled": false,
+    "cores": "auto"
+  },
+  "servers": {
+    "http": {
+      "enabled": true,
+      "port": 3333,
+      "namespace": "/v1",
+      "methods": ["get", "put", "post", "delete", "options"],
+      "webSockets": false
+    },
+    "tcp": {
+      "enabled": false,
+      "port": 3334,
+      "allowHalfOpen": false,
+      "pauseOnConnect": false
+    },
+    "udp": {
+      "enabled": false,
+      "type": "udp4",
+      "port": 3335
+    }
+  }
+```
+This will evaluate www.example.com:3333/v1
 ## TCP
 _app/config/config.json_
 ```js
